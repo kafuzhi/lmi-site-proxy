@@ -1,0 +1,14 @@
+name = "lmi-rom-site"
+main = "worker.js"
+compatibility_date = "2026-01-01"
+
+# KV 可选：绑定后用 origin 键可随时切换源站，无需改代码重新部署
+# [[kv_namespaces]]
+# binding = "CFG"
+# id = "<KV_NAMESPACE_ID>"
+
+# 自定义域（hypersu，群友赞助）：拿到域名后在 Cloudflare 面板绑定，
+# 或在这里加 routes。用 workers.dev 免费域名则无需此项。
+# [[routes]]
+# pattern = "rom.example.hypersu.cc/*"
+# zone_id = "<ZONE_ID>"
