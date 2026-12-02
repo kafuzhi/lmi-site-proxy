@@ -10,7 +10,7 @@
      → /fjp/ 下载仍 302 跳小飞机网盘
 ```
 
-- **固定地址**：源站（Codespace / trycloudflare）地址会变，Worker 地址永久不变。
+- **固定地址**：源站是 trycloudflare 临时隧道（每次重启会变），地址写死在 `worker.js` 的 `DEFAULT_ORIGIN`；Worker 地址永久不变，源站变了只需改 KV 的 `origin` 键或改代码重新部署。
 - **加速**：页面走 CF 边缘节点；静态资源缓存 5 分钟。
 - **注意**：ROM 大文件下载走小飞机网盘，不受本 Worker 影响。
 

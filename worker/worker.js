@@ -9,7 +9,7 @@
  * 说明：这是"照搬朋友那套"的站点反代 —— 给下载站一个免费、固定、走 CF 的入口。
  * 真正的大文件下载仍是页面里的 /fjp/ 302 → 小飞机网盘，与本 Worker 无关。
  */
-const DEFAULT_ORIGIN = 'https://lmi-gateway-p7744v56g4jwh5gv-8080.app.github.dev';
+const DEFAULT_ORIGIN = 'https://objectives-additions-timber-parish.trycloudflare.com';
 
 // 站点是 HTML 页面，保留源站的 content-type / 缓存头即可，不注入 CORS。
 export default {
